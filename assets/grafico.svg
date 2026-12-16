@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img">
+  <title>Tempo estimado por estilo — rosa 12 cm no antebraço</title>
+  <rect x="0" y="0" width="900" height="520" fill="#f3e9d2"/>
+  <rect x="18" y="18" width="864" height="484" fill="none" stroke="#8a7a5c" stroke-width="2"/>
+  <text x="450" y="66" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#26221d">Tempo estimado por estilo</text>
+  <text x="450" y="94" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#5c5344">rosa · 12 cm · antebraço · semente 13 (estimativa, não promessa)</text>
+  <text x="56" y="170" font-family="Georgia,serif" font-size="19" fill="#26221d">Tradicional</text>
+  <rect x="300" y="140" width="343.0" height="42" fill="#b23a2e" stroke="#26221d" stroke-width="1.5"/>
+  <text x="655.0" y="169" font-family="monospace" font-size="18" fill="#26221d">188 min</text>
+  <text x="56" y="254" font-family="Georgia,serif" font-size="19" fill="#26221d">Fineline</text>
+  <rect x="300" y="224" width="253.6" height="42" fill="#8a7a5c" stroke="#26221d" stroke-width="1.5"/>
+  <text x="565.6" y="253" font-family="monospace" font-size="18" fill="#26221d">139 min</text>
+  <text x="56" y="338" font-family="Georgia,serif" font-size="19" fill="#26221d">Blackwork</text>
+  <rect x="300" y="308" width="520.0" height="42" fill="#171512" stroke="#26221d" stroke-width="1.5"/>
+  <text x="832.0" y="337" font-family="monospace" font-size="18" fill="#26221d">285 min</text>
+  <text x="56" y="422" font-family="Georgia,serif" font-size="19" fill="#26221d">Aquarela (simulada)</text>
+  <rect x="300" y="392" width="357.6" height="42" fill="#c65b4e" stroke="#26221d" stroke-width="1.5"/>
+  <text x="669.6" y="421" font-family="monospace" font-size="18" fill="#26221d">196 min</text>
+</svg>
